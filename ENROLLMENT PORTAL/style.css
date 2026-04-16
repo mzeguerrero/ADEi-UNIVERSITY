@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+    background: linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%);
+    font-family: 'Inter', sans-serif;
+    color: #1e293b;
+    line-height: 1.5;
+    padding: 40px 20px;
+    min-height: 100vh;
+}
+
+/* ================= FORM CONTAINER ================= */
+#enrollmentForm {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 20px 25px -5px rgba(0,0,0,0.05),
+                0 10px 10px -5px rgba(0,0,0,0.04);
+}
+
+/* ================= TITLE ================= */
+#enrollmentForm h2 {
+    color: #4c1d95;
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 2rem;
+    border-bottom: 2px solid #ddd6fe;
+    padding-bottom: 1rem;
+}
+
+/* ================= FIELDSETS ================= */
+#enrollmentForm fieldset {
+    border: 1px solid #ddd6fe;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 32px;
+}
+
+#enrollmentForm legend {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #7c3aed;
+    padding: 0 12px;
+}
+
+/* ================= LABELS ================= */
+#enrollmentForm label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #4b5563;
+    margin-bottom: 6px;
+}
+
+/* ================= GRID SYSTEM ================= */
+#enrollmentForm .grid-row {
+    display: grid;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+#enrollmentForm .four-cols {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+#enrollmentForm .three-cols {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+#enrollmentForm .two-cols {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* ================= INPUTS ================= */
+#enrollmentForm input,
+#enrollmentForm select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    transition: 0.2s ease;
+}
+
+/* focus */
+#enrollmentForm input:focus,
+#enrollmentForm select:focus {
+    outline: none;
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 4px rgba(139,92,246,0.15);
+}
+
+/* required highlight */
+#enrollmentForm input:required,
+#enrollmentForm select:required {
+    border-left: 5px solid #8b5cf6;
+}
+
+/* specify boxes */
+#enrollmentForm .specify-box {
+    margin-top: 8px;
+    border: 1px dashed #c084fc;
+    background: #fdfaff;
+}
+
+/* ================= RADIO ================= */
+#enrollmentForm .radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+#enrollmentForm .radio-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#enrollmentForm input[type="radio"] {
+    accent-color: #7c3aed;
+    width: 18px;
+    height: 18px;
+}
+
+/* ================= SUBMIT BUTTON ================= */
+#enrollmentForm .submit-btn {
+    width: 100%;
+    background: linear-gradient(to right, #7c3aed, #6d28d9);
+    color: white;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* hover */
+#enrollmentForm .submit-btn:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
